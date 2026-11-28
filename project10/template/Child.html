@@ -1,0 +1,8 @@
+{%extends "base.html"%}
+{%block b1%}
+<h2>This is Child template</h2>
+{%endblock b1%}
+{%block b2%}
+{{block.super}}
+<h2>This is Override class</h2>
+{%endblock b2%}

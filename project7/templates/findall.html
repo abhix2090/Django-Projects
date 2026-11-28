@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="2" width="50%" align="center">
+        <tr>
+            <td>Roll Number</td>
+            <td>Name</td>
+            <td>Class</td>
+        </tr>
+        {%for val in stud%}
+        <tr>
+            <td>{{val.rno}}</td>
+            <td>{{val.name}}</td>
+            <td>{{val.cls}}</td>
+        </tr>
+        {%endfor%}
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="2" width="50%" align="center">
+        <form action="/findjob" method="get">
+            <tr>
+                <td>Job</td>
+                <td>
+                    <select name="job">
+                        <option value="Manager">Manager</option>
+                        <option value="CEO">CEO</option>
+                        <option value="HR">HR</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><input type="submit" value="Find"></td>
+                <td><input type="reset" value="clear"></td>
+            </tr>
+        </form>
+    </table>
+    <br>
+    <br>
+    <br>
+    <table border="2" width="50%" align="center">
+            <tr>
+                <td>Employee No</td>
+                <td>Employee Name</td>
+                <td>JOB</td>
+                <td>Salary</td>
+            </tr>
+            {%for emp in qs%}
+            <tr>
+                <td>{{emp.empno}}</td>
+                <td>{{emp.empname}}</td>
+                <td>{{emp.job}}</td>
+                <td>{{emp.sal}}</td>
+            </tr>
+            {%endfor%}
+    </table>
+</body>
+</html>

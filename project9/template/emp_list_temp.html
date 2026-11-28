@@ -1,0 +1,21 @@
+{%extends "base.html"%}
+{%block content%}
+<table class="table table-striped table-bordered">
+    <tr>
+        <th>Employee No</th>
+        <th>Employee Name</th>
+        <th>Employee Job</th>
+        <th>Employee Salary</th>
+    </tr>
+    {%for oi in qs%}
+    <tr>
+        <th>{{oi.empno}}</th>
+        <th>{{oi.empname}}</th>
+        <th>{{oi.job}}</th>
+        <th>{{oi.sal}}</th>
+        <th><a href="/emp_edit/{{oi.empno}}">EDIT</a></th>
+        <th><a href="/emp_delete/{{oi.empno}}/">DELETE</a></th>
+    </tr>
+    {%endfor%}
+</table>
+{%endblock content%}

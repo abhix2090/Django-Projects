@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="2" weight="50%" align="center">
+        <tr>
+            <th>Product ID</th>
+            <th>Product Name</th>
+            <th>Product Quantity</th>
+            <th>Product Price</th>
+        </tr>
+        {% for p in prod %}
+        <tr>
+            <th>{{p.prodID}}</th>
+            <th>{{p.pname}}</th>
+            <th>{{p.qty}}</th>
+            <th>{{p.price}}</th>
+        </tr>
+        {%endfor%}
+    </table>
+</body>
+</html>

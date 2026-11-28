@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="2" width="50%" align="center">
+        <tr>
+            <td>Roll No</td>
+            <td>Name</td>
+            <td>Course</td>
+            <td>Photo</td>
+        </tr>
+        {% for stud in student %}
+        <tr>
+            <td>{{stud.rollno}}</td>
+            <td>{{stud.name}}</td>
+            <td>{{stud.course}}</td>
+            <td><img src="{{stud.photo.url}}" width="50%" height="50%"></td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

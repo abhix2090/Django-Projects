@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="/findresult">
+        <table border="2" width="50%" align="center">
+            <tr>
+                <td>Rollno</td>
+                <td><input type="text" name="rollno"></td>
+            </tr>
+            <tr>
+                <td>
+                    <input type="submit" value="find">
+                </td>
+                <td>
+                    <input type="reset" value="clear">
+                </td>
+            </tr>
+            <tr>
+                <td>Name</td>
+                <td>{{stud.name}}</td>
+            </tr>
+            <tr>
+                <td>Subject1</td>
+                <td>{{stud.sub1}}</td>
+            </tr>
+            <tr>
+                <td>Subject2</td>
+                <td>{{stud.sub2}}</td>
+            </tr>
+            <tr>
+                <td>Total</td>
+                <td>{{total}}</td>
+            </tr>
+            <tr>
+                <td>Avg</td>
+                <td>{{avg}}</td>
+            </tr>
+            <tr>
+                <td>Result</td>
+                <td>{{result}}</td>
+            </tr>
+        </table>
+    </form>
+    <h2>{{msg}}</h2>
+</body>
+</html>

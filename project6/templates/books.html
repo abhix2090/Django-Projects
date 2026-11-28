@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="2" width="50%" align="center">
+    <form action="/insert_book/" method="POST">
+        {%csrf_token%}
+        <tr>
+            <td>Bookid</td>
+            <td><input type=text name="bid"></td>
+        </tr>
+        <tr>
+            <td>Book Name</td>
+            <td><input type=text name="bname"></td>
+        </tr>
+        <tr>
+            <td><input type="submit" value="save"></td>
+            <td><input typr="reset" value="clear"></td>
+        </tr>
+    </form>
+    </table>
+    <h2>{{msg}}</h2>
+</body>
+</html>

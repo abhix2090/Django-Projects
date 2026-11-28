@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<form action="/emp_data/" method="POST">
+    {% csrf_token %}
+
+    <table>
+        <tr>
+            <td>Employee No</td>
+            <td><input type="number" name="empno"></td>
+        </tr>
+
+        <tr>
+            <td>Employee Name</td>
+            <td><input type="text" name="empname"></td>
+        </tr>
+
+        <tr>
+            <td>Job</td>
+            <td><input type="text" name="job"></td>
+        </tr>
+
+        <tr>
+            <td>Salary</td>
+            <td><input type="number" name="sal"></td>
+        </tr>
+
+        <tr>
+            <td><input type="submit" value="Save"></td>
+            <td><input type="reset" value="Clear"></td>
+        </tr>
+    </table>
+</form>
+
+{% endblock content %}

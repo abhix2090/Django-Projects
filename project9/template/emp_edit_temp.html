@@ -1,0 +1,28 @@
+{%extends "base.html"%}
+{%block content%}
+<form action="/emp_update/" method="POST">
+    {%csrf_token%}
+    <table class="table table-striped table-bordered">
+        <tr>
+            <td>Employee No</td>
+            <td><input type="number" name="empno" value={{oi.empno}}></td>
+        </tr>
+        <tr>
+            <td>Employee Name</td>
+            <td><input type="text" name="empname" value={{oi.empname}}></td>
+        </tr>
+        <tr>
+            <td>Job</td>
+            <td><input type="text" name="job" value={{oi.job}}></td>
+        </tr>
+        <tr>
+            <td>Salary</td>
+            <td><input type="number" name="sal" value={{oi.sal}}></td>
+        </tr>
+        <tr>
+            <td><input type="submit" value="save"></td>
+            <td><input type="reset" value="clear"></td>
+        </tr>
+    </table>
+</form>
+{%endblock content%}
